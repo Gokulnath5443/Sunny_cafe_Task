@@ -1,0 +1,38 @@
+*{
+    margin:0%;
+    padding:0%;
+    font-family: 'Times New Roman', Times, serif;
+}
+.tabel,tr,th,td,.thh{
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 6px;
+            text-align: center;
+            font-size: medium;  
+        
+}
+.parag{
+    font-size: x-large;
+    text-align: center;
+
+}
+.parag:hover{
+    transform: scale(1.1);
+    transition: 0.2s;
+}
+.th{
+    color: #F9F9F9;
+    width: 600px;
+    background-color: #6B4226;
+}
+.thh{
+    color: #F9F9F9;
+    width: 300px;
+    background-color: #6B4226;
+}
+#black{
+    background-color: #F9F9F9;
+}
+#price{
+    height: 300px;
+}

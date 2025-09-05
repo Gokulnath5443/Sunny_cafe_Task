@@ -1,0 +1,50 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Times New Roman', Times, serif;
+    overflow-x: hidden;
+}
+.ban{
+    height: 150px;
+background-image: url(./bann.png) ;
+background-repeat: no-repeat;
+background-size: 1300px;
+margin: 0%;
+padding: 0%;
+}
+.list{
+ padding-top: 100px;
+    
+}
+
+.menu{
+    display: inline;
+ 
+}
+.anchor{
+    
+    padding-left: 15px;
+    color: aliceblue;
+    font-size: x-large;
+    text-decoration-line: none;
+
+}
+.anchor:hover{
+    transform: scale(1.1);
+     transition: 0.2s;
+}
+.pa{
+    font-size: x-large;
+}
+.pa:hover{
+      transform: scale(1.1);
+    transition: 0.2s;
+
+}
+.foot{
+    background-color: rgb(163, 163, 163);
+}
+.fot{
+    color: aliceblue;
+    text-align: center;
+}
